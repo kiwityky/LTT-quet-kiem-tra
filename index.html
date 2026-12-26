@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chấm phiếu trắc nghiệm</title>
-<meta name="claude:search" content="Ứng dụng quét phiếu trắc nghiệm bằng camera điện thoại, tương tự ZipGrade nhưng không lưu ảnh. Giáo viên nhập đáp án, đưa phiếu 16 câu A-B-C-D và 4 ý đúng/sai vào khung, xem ngay điểm và các câu sai, rồi chép bảng điểm sang Excel. Giao diện tiếng Việt màu mực tím, điểm lớn, câu sai màu đỏ. Bubble sheet scanner, OMR grader.">
+<meta name="claude:search" content="Ứng dụng quét phiếu trắc nghiệm bằng camera điện thoại, tương tự ZipGrade nhưng không lưu ảnh. Giáo viên nhập đáp án, đưa phiếu 16 câu A-B-C-D và 4 ý đúng/sai vào khung, xem ngay điểm và các câu sai, rồi chép bảng điểm sang Excel. Có mẫu phiếu PNG để tải về in. Giao diện tiếng Việt màu mực tím, điểm lớn, câu sai màu đỏ. Bubble sheet scanner, OMR grader.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#17131f);--ink:light-dark(#1d1530,#f1edf8);--ink2:light-dark(#5b5270,#b7aecb);--line:light-dark(#d9d2e8,#3d3452);--soft:light-dark(#f1edf9,#261f35);--vio:light-dark(#4a2391,#b99cf5);--on:light-dark(#fff,#1c0f38);--red:light-dark(#c8102e,#ff7a86);--top:#4a2391}
@@ -92,6 +92,13 @@ td button{padding:0 10px}.c1{width:32%}.c2{width:17%}.c4{width:58px}
 <table id="tb"><thead><tr><th class="c1">Họ tên / SBD</th><th class="c2">Điểm</th><th>Câu sai</th><th class="c4"></th></tr></thead><tbody></tbody></table>
 <div id="stat"></div>
 </section>
+<style>
+#tai{margin-top:36px;padding-top:20px;border-top:1.5px solid var(--line)}#tai>*+*{margin-top:10px}
+#tai a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1.5px solid var(--vio);border-radius:8px;color:var(--vio);font-weight:600;text-decoration:none}
+</style>
+<section id="tai"><h2>Tải mẫu phiếu</h2>
+<div class="row"><a href="mau-phieu-to-20-cau.png" download>Phần tô 20 câu (PNG)</a><a href="trang-bai-lam-A4.png" download>Trang bài làm A4 (PNG)</a></div>
+<p class="mut">Chèn phần tô vào Word với chiều rộng 17,8 cm, giữ nguyên tỉ lệ và đủ bốn dấu góc. Trang A4 in ở cỡ 100%.</p></section>
 </main>
 <script>
 /* ===== Bộ đọc phiếu (OMR): không phụ thuộc thư viện ngoài. Đơn vị hình học: mm ===== */
